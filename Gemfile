@@ -73,4 +73,4 @@ gem "tailwindcss-rails", "~> 4.7"
 
 gem "ruby_llm", "~> 2.2"
 
-gem "ruby_llm-test", "~> 0.3.0", group: :test
+gem "ruby_llm-test", "~> 0.4.0", group: :test
